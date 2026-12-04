@@ -166,6 +166,7 @@ hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("mpc toggle"))
 
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(web_browser))
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("steam"))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("EpicGamesLauncher"))
 
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("nsxiv -t ~/Pictures/Wallpapers/*"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("~/Scripts/wallpaper-setter/script.sh"))
