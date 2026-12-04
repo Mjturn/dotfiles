@@ -373,4 +373,6 @@ hl.window_rule({
 
 hl.window_rule({ match = { class = terminal }, workspace = 1 })
 hl.window_rule({ match = { class = "brave-browser" }, workspace = 2 })
-hl.window_rule({ match = { class = "video_player" }, workspace = 3 })
+hl.window_rule({ match = { class = video_player }, workspace = 3 })
+hl.window_rule({ match = { class = "steam" }, workspace = 4 })
+hl.window_rule({ match = { class = "EpicGamesLauncher" }, workspace = 5 })
